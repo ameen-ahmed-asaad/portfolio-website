@@ -21,5 +21,3 @@ Open `index.html` in a browser. The pictures are in `img/`.
 - [Law firm website](https://github.com/ameen-ahmed-asaad/law-firm-website-demo)
 
 Both are demo copies of real client projects, with made-up names, logos and pictures. The web addresses in the screenshots are examples and do not open.
-
-Built with AI-assisted coding.
